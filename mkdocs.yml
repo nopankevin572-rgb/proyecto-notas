@@ -1,0 +1,20 @@
+site_name: Mi Documentación
+
+theme:
+  name: material
+
+markdown_extensions:
+  - attr_list
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Requisitos: requisitos.md
+  - Uso: uso.md
+  - Estructura: estructura.md
+  - Funcionalidades: funcionalidades.md
+  - Base de datos: base_datos.md
+  - Pruebas: pruebas.md
+  - Tecnologías: tecnologias.md
+  - Conclusiones: conclusiones.md
+  - Integrantes: integrantes.md

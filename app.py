@@ -64,6 +64,7 @@ def export_pdf(nombre, df):
     p.save()
     return buffer.getvalue()
 
+
 # --- 4. SISTEMA DE LOGIN Y REGISTRO MEJORADO ---
 if 'logged_in' not in st.session_state:
     st.session_state.logged_in = False

@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Caché de pytest
+.pytest_cache/
+
+# Carpeta generada por MkDocs
+site/
+
+# Bases de datos SQLite
+*.db
+
+# Variables de entorno
+.env
+
+# Configuración VS Code
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

@@ -1,3 +1,6 @@
 reportlab 
 streamlit
 pandas
+pytest
+mkdocs 
+mkdocs-material
